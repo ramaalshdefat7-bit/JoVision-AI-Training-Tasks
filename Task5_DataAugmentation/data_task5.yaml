@@ -1,0 +1,11 @@
+path: /content/YOLO_Dataset
+train: images/train_final
+val: images/val
+test: images/test
+names:
+  0: pawn
+  1: knight
+  2: bishop
+  3: rook
+  4: queen
+  5: king
