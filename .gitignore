@@ -1,0 +1,6 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+*Task3_FingerPressure*نسخة*/
